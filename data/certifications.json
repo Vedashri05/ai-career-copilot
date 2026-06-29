@@ -1,0 +1,284 @@
+[
+  {
+    "role": "Software Engineer",
+    "beginner": [
+      "Oracle Certified Foundations Associate, Java",
+      "Meta Programming with Java",
+      "Google IT Automation with Python"
+    ],
+    "intermediate": [
+      "Microsoft Azure Fundamentals (AZ-900)",
+      "AWS Cloud Practitioner",
+      "GitHub Foundations"
+    ],
+    "advanced": [
+      "Oracle Professional Java Developer",
+      "AWS Developer Associate",
+      "Microsoft Azure Developer Associate (AZ-204)"
+    ]
+  },
+
+  {
+    "role": "Backend Developer",
+    "beginner": [
+      "Meta Back-End Developer Professional Certificate",
+      "Google IT Automation with Python",
+      "MongoDB Basics"
+    ],
+    "intermediate": [
+      "AWS Cloud Practitioner",
+      "Microsoft Azure Fundamentals",
+      "Docker Essentials"
+    ],
+    "advanced": [
+      "AWS Developer Associate",
+      "Docker Certified Associate",
+      "Red Hat Certified System Administrator (RHCSA)"
+    ]
+  },
+
+  {
+    "role": "Frontend Developer",
+    "beginner": [
+      "Meta Front-End Developer Professional Certificate",
+      "Responsive Web Design (freeCodeCamp)",
+      "JavaScript Algorithms and Data Structures (freeCodeCamp)"
+    ],
+    "intermediate": [
+      "Meta React Developer",
+      "Google UX Design Certificate",
+      "Microsoft HTML & CSS Certification"
+    ],
+    "advanced": [
+      "Meta Advanced React",
+      "Microsoft Azure Developer Associate",
+      "AWS Developer Associate"
+    ]
+  },
+
+  {
+    "role": "Full Stack Developer",
+    "beginner": [
+      "Meta Full Stack Developer Professional Certificate",
+      "MongoDB Basics",
+      "GitHub Foundations"
+    ],
+    "intermediate": [
+      "AWS Cloud Practitioner",
+      "Docker Essentials",
+      "Node.js Application Development"
+    ],
+    "advanced": [
+      "AWS Developer Associate",
+      "Docker Certified Associate",
+      "Microsoft Azure Developer Associate"
+    ]
+  },
+
+  {
+    "role": "Mobile App Developer",
+    "beginner": [
+      "Android Basics by Google",
+      "Meta Android Developer",
+      "Flutter Development Bootcamp"
+    ],
+    "intermediate": [
+      "Associate Android Developer",
+      "Firebase Essentials",
+      "Google Play Academy"
+    ],
+    "advanced": [
+      "Professional Android Developer",
+      "Google Cloud Associate Engineer",
+      "AWS Developer Associate"
+    ]
+  },
+  {
+    "role": "Machine Learning Engineer",
+    "beginner": [
+      "Google Machine Learning Crash Course",
+      "IBM Machine Learning Professional Certificate",
+      "DeepLearning.AI Machine Learning Specialization"
+    ],
+    "intermediate": [
+      "TensorFlow Developer Certificate",
+      "AWS Certified Machine Learning Engineer – Associate",
+      "Microsoft Azure AI Fundamentals (AI-900)"
+    ],
+    "advanced": [
+      "AWS Certified Machine Learning – Specialty",
+      "Google Professional Machine Learning Engineer",
+      "Databricks Certified Machine Learning Professional"
+    ]
+  },
+
+  {
+    "role": "AI Engineer",
+    "beginner": [
+      "Microsoft Azure AI Fundamentals (AI-900)",
+      "IBM AI Engineering Professional Certificate",
+      "DeepLearning.AI AI for Everyone"
+    ],
+    "intermediate": [
+      "DeepLearning.AI Generative AI with LLMs",
+      "Hugging Face NLP Course",
+      "Google Generative AI Learning Path"
+    ],
+    "advanced": [
+      "Google Professional Machine Learning Engineer",
+      "AWS Certified Machine Learning – Specialty",
+      "NVIDIA Deep Learning Institute Certifications"
+    ]
+  },
+
+  {
+    "role": "Data Scientist",
+    "beginner": [
+      "IBM Data Science Professional Certificate",
+      "Google Advanced Data Analytics Professional Certificate",
+      "Microsoft Power BI Data Analyst Associate (PL-300)"
+    ],
+    "intermediate": [
+      "DeepLearning.AI Machine Learning Specialization",
+      "Databricks Data Scientist Associate",
+      "Tableau Desktop Specialist"
+    ],
+    "advanced": [
+      "Google Professional Data Engineer",
+      "AWS Certified Data Engineer – Associate",
+      "Databricks Certified Data Scientist Professional"
+    ]
+  },
+
+  {
+    "role": "Data Analyst",
+    "beginner": [
+      "Google Data Analytics Professional Certificate",
+      "IBM Data Analyst Professional Certificate",
+      "Microsoft Excel Expert Certification"
+    ],
+    "intermediate": [
+      "Microsoft Power BI Data Analyst Associate (PL-300)",
+      "Tableau Desktop Specialist",
+      "SQL for Data Analytics Certification"
+    ],
+    "advanced": [
+      "Google Professional Data Engineer",
+      "Tableau Certified Data Analyst",
+      "Microsoft Fabric Analytics Engineer Associate"
+    ]
+  },
+
+  {
+    "role": "MLOps Engineer",
+    "beginner": [
+      "Docker Foundations Professional Certificate",
+      "Linux Foundation LFS101",
+      "AWS Cloud Practitioner"
+    ],
+    "intermediate": [
+      "AWS Machine Learning Engineer – Associate",
+      "Microsoft Azure AI Engineer Associate (AI-102)",
+      "Google Cloud Associate Cloud Engineer"
+    ],
+    "advanced": [
+      "Kubeflow for MLOps Certification",
+      "Databricks Machine Learning Professional",
+      "Certified Kubernetes Application Developer (CKAD)"
+    ]
+  },
+  {
+    "role": "Cloud Engineer",
+    "beginner": [
+      "AWS Certified Cloud Practitioner",
+      "Microsoft Azure Fundamentals (AZ-900)",
+      "Google Cloud Digital Leader"
+    ],
+    "intermediate": [
+      "AWS Certified Solutions Architect – Associate",
+      "Microsoft Azure Administrator Associate (AZ-104)",
+      "Google Associate Cloud Engineer"
+    ],
+    "advanced": [
+      "AWS Certified Solutions Architect – Professional",
+      "Google Professional Cloud Architect",
+      "Microsoft Azure Solutions Architect Expert (AZ-305)"
+    ]
+  },
+
+  {
+    "role": "DevOps Engineer",
+    "beginner": [
+      "AWS Certified Cloud Practitioner",
+      "Linux Foundation LFS101",
+      "Docker Foundations Professional Certificate"
+    ],
+    "intermediate": [
+      "Certified Kubernetes Application Developer (CKAD)",
+      "HashiCorp Terraform Associate",
+      "AWS SysOps Administrator – Associate"
+    ],
+    "advanced": [
+      "Certified Kubernetes Administrator (CKA)",
+      "AWS DevOps Engineer – Professional",
+      "Red Hat Certified Engineer (RHCE)"
+    ]
+  },
+
+  {
+    "role": "Cybersecurity Analyst",
+    "beginner": [
+      "Google Cybersecurity Professional Certificate",
+      "CompTIA Security+",
+      "Cisco Certified Support Technician (CCST Cybersecurity)"
+    ],
+    "intermediate": [
+      "Certified Ethical Hacker (CEH)",
+      "CompTIA CySA+",
+      "Cisco Certified CyberOps Associate"
+    ],
+    "advanced": [
+      "Certified Information Systems Security Professional (CISSP)",
+      "Offensive Security Certified Professional (OSCP)",
+      "GIAC Security Essentials (GSEC)"
+    ]
+  },
+
+  {
+    "role": "QA Automation Engineer",
+    "beginner": [
+      "ISTQB Certified Tester Foundation Level (CTFL)",
+      "Selenium WebDriver Certification",
+      "Postman API Fundamentals Student Expert"
+    ],
+    "intermediate": [
+      "ISTQB Agile Tester",
+      "Certified Selenium Automation Tester",
+      "JMeter Performance Testing Certification"
+    ],
+    "advanced": [
+      "ISTQB Test Automation Engineer",
+      "Certified Software Quality Analyst (CSQA)",
+      "Certified Agile Tester"
+    ]
+  },
+
+  {
+    "role": "Business Analyst",
+    "beginner": [
+      "Microsoft Power BI Data Analyst Associate (PL-300)",
+      "Google Business Intelligence Professional Certificate",
+      "IBM Business Analyst Professional Certificate"
+    ],
+    "intermediate": [
+      "ECBA (Entry Certificate in Business Analysis)",
+      "PMI Professional in Business Analysis (PMI-PBA)",
+      "Certified ScrumMaster (CSM)"
+    ],
+    "advanced": [
+      "CBAP (Certified Business Analysis Professional)",
+      "PMI Agile Certified Practitioner (PMI-ACP)",
+      "SAFe Agilist Certification"
+    ]
+  }
+]

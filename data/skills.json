@@ -1,0 +1,726 @@
+[
+  {
+    "category": "Programming Languages",
+    "skills": [
+      "Python",
+      "Java",
+      "C",
+      "C++",
+      "JavaScript",
+      "TypeScript",
+      "Go",
+      "Rust",
+      "Kotlin",
+      "Swift",
+      "PHP",
+      "R",
+      "MATLAB",
+      "Scala",
+      "Bash"
+    ]
+  },
+
+  {
+    "category": "Web Development",
+    "skills": [
+      "HTML",
+      "CSS",
+      "Bootstrap",
+      "Tailwind CSS",
+      "SASS",
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Next.js",
+      "Angular",
+      "Vue.js",
+      "Redux",
+      "Responsive Design",
+      "Web Accessibility"
+    ]
+  },
+
+  {
+    "category": "Backend Development",
+    "skills": [
+      "Node.js",
+      "Express.js",
+      "FastAPI",
+      "Flask",
+      "Django",
+      "Spring Boot",
+      "REST API",
+      "GraphQL",
+      "JWT Authentication",
+      "OAuth",
+      "Microservices",
+      "API Gateway"
+    ]
+  },
+
+  {
+    "category": "Databases",
+    "skills": [
+      "SQL",
+      "MySQL",
+      "PostgreSQL",
+      "SQLite",
+      "MongoDB",
+      "Redis",
+      "Firebase",
+      "Oracle Database",
+      "MariaDB",
+      "Cassandra",
+      "DynamoDB",
+      "Neo4j"
+    ]
+  },
+
+  {
+    "category": "Artificial Intelligence",
+    "skills": [
+      "Machine Learning",
+      "Deep Learning",
+      "Natural Language Processing",
+      "Computer Vision",
+      "Generative AI",
+      "Large Language Models",
+      "Prompt Engineering",
+      "RAG",
+      "Fine-Tuning",
+      "Transfer Learning",
+      "Model Deployment",
+      "Vector Databases"
+    ]
+  },
+
+  {
+    "category": "Machine Learning Libraries",
+    "skills": [
+      "Scikit-learn",
+      "TensorFlow",
+      "PyTorch",
+      "Keras",
+      "XGBoost",
+      "LightGBM",
+      "CatBoost",
+      "OpenCV",
+      "NLTK",
+      "spaCy",
+      "Hugging Face Transformers",
+      "LangChain",
+      "LlamaIndex"
+    ]
+  },
+
+  {
+    "category": "Data Science",
+    "skills": [
+      "Pandas",
+      "NumPy",
+      "Matplotlib",
+      "Seaborn",
+      "Plotly",
+      "Feature Engineering",
+      "EDA",
+      "Data Cleaning",
+      "Data Visualization",
+      "Statistics",
+      "Probability",
+      "Hypothesis Testing",
+      "Time Series Analysis",
+      "Power BI",
+      "Tableau"
+    ]
+  },
+
+  {
+    "category": "Cloud Computing",
+    "skills": [
+      "AWS",
+      "Azure",
+      "Google Cloud Platform",
+      "EC2",
+      "S3",
+      "Lambda",
+      "IAM",
+      "Cloud Functions",
+      "Virtual Machines",
+      "Cloud Storage"
+    ]
+  },
+
+  {
+    "category": "DevOps",
+    "skills": [
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "Jenkins",
+      "GitHub Actions",
+      "GitLab CI/CD",
+      "Ansible",
+      "Prometheus",
+      "Grafana",
+      "Helm",
+      "Nginx"
+    ]
+  },
+
+  {
+    "category": "Cybersecurity",
+    "skills": [
+      "Networking",
+      "Linux",
+      "Ethical Hacking",
+      "Cryptography",
+      "OWASP Top 10",
+      "Wireshark",
+      "Nmap",
+      "Burp Suite",
+      "Metasploit",
+      "Firewalls",
+      "Penetration Testing",
+      "Incident Response"
+    ]
+  },
+
+  {
+    "category": "Mobile Development",
+    "skills": [
+      "Android",
+      "Kotlin",
+      "Java",
+      "Flutter",
+      "Dart",
+      "React Native",
+      "Swift",
+      "Firebase",
+      "Jetpack Compose"
+    ]
+  },
+
+  {
+    "category": "Software Testing",
+    "skills": [
+      "Manual Testing",
+      "Automation Testing",
+      "Selenium",
+      "Playwright",
+      "Cypress",
+      "JUnit",
+      "TestNG",
+      "PyTest",
+      "Postman",
+      "API Testing",
+      "Performance Testing",
+      "JMeter"
+    ]
+  },
+
+  {
+    "category": "Version Control",
+    "skills": [
+      "Git",
+      "GitHub",
+      "GitLab",
+      "Bitbucket"
+    ]
+  },
+
+  {
+    "category": "Data Structures & Algorithms",
+    "skills": [
+      "Arrays",
+      "Strings",
+      "Linked Lists",
+      "Stacks",
+      "Queues",
+      "Trees",
+      "Binary Trees",
+      "Binary Search Trees",
+      "Graphs",
+      "Heaps",
+      "Hash Maps",
+      "Recursion",
+      "Backtracking",
+      "Dynamic Programming",
+      "Greedy Algorithms",
+      "Trie"
+    ]
+  },
+
+  {
+    "category": "Core Computer Science",
+    "skills": [
+      "Object Oriented Programming",
+      "Operating Systems",
+      "Database Management Systems",
+      "Computer Networks",
+      "Software Engineering",
+      "System Design",
+      "Distributed Systems",
+      "Compiler Design",
+      "Computer Architecture"
+    ]
+  },
+
+  {
+    "category": "Business & Analytics",
+    "skills": [
+      "Business Analysis",
+      "Requirement Gathering",
+      "Agile",
+      "Scrum",
+      "JIRA",
+      "Excel",
+      "Documentation",
+      "Stakeholder Management"
+    ]
+  },
+
+  {
+    "category": "Soft Skills",
+    "skills": [
+      "Communication",
+      "Leadership",
+      "Teamwork",
+      "Problem Solving",
+      "Critical Thinking",
+      "Analytical Thinking",
+      "Decision Making",
+      "Adaptability",
+      "Time Management",
+      "Creativity",
+      "Presentation Skills",
+      "Public Speaking",
+      "Negotiation",
+      "Conflict Resolution",
+      "Emotional Intelligence",
+      "Self Learning",
+      "Growth Mindset",
+      "Attention to Detail",
+      "Collaboration",
+      "Mentoring"
+    ]
+  },
+  {
+    "category": "Data Engineering",
+    "skills": [
+      "Apache Spark",
+      "Apache Hadoop",
+      "Apache Kafka",
+      "Apache Airflow",
+      "Apache Hive",
+      "Apache Pig",
+      "ETL",
+      "Data Warehousing",
+      "Snowflake",
+      "BigQuery",
+      "Databricks",
+      "Data Pipelines"
+    ]
+  },
+
+  {
+    "category": "Generative AI",
+    "skills": [
+      "LangChain",
+      "LlamaIndex",
+      "RAG",
+      "Vector Embeddings",
+      "Pinecone",
+      "ChromaDB",
+      "FAISS",
+      "Prompt Engineering",
+      "Function Calling",
+      "AI Agents",
+      "Model Context Protocol (MCP)",
+      "OpenAI API",
+      "Groq API",
+      "Gemini API",
+      "Claude API",
+      "Ollama",
+      "vLLM"
+    ]
+  },
+
+  {
+    "category": "Deep Learning",
+    "skills": [
+      "Artificial Neural Networks",
+      "CNN",
+      "RNN",
+      "LSTM",
+      "GRU",
+      "Transformers",
+      "Attention Mechanism",
+      "GANs",
+      "Autoencoders",
+      "Transfer Learning",
+      "Fine-Tuning",
+      "Model Quantization"
+    ]
+  },
+
+  {
+    "category": "Computer Vision",
+    "skills": [
+      "OpenCV",
+      "YOLO",
+      "Image Classification",
+      "Object Detection",
+      "Image Segmentation",
+      "OCR",
+      "Pose Estimation",
+      "MediaPipe",
+      "Albumentations"
+    ]
+  },
+
+  {
+    "category": "Natural Language Processing",
+    "skills": [
+      "Text Classification",
+      "Named Entity Recognition",
+      "Sentiment Analysis",
+      "Tokenization",
+      "Word Embeddings",
+      "BERT",
+      "GPT",
+      "T5",
+      "Sentence Transformers",
+      "spaCy",
+      "NLTK"
+    ]
+  },
+
+  {
+    "category": "Big Data",
+    "skills": [
+      "HDFS",
+      "MapReduce",
+      "Apache Spark",
+      "Apache Kafka",
+      "Hive",
+      "Pig",
+      "NoSQL",
+      "Data Lakes",
+      "Data Lakehouse"
+    ]
+  },
+
+  {
+    "category": "Networking",
+    "skills": [
+      "TCP/IP",
+      "HTTP",
+      "HTTPS",
+      "DNS",
+      "DHCP",
+      "SMTP",
+      "FTP",
+      "SSH",
+      "OSI Model",
+      "Routing",
+      "Switching",
+      "VPN"
+    ]
+  },
+
+  {
+    "category": "Operating Systems",
+    "skills": [
+      "Linux",
+      "Windows",
+      "Ubuntu",
+      "Shell Scripting",
+      "Process Management",
+      "Threads",
+      "Memory Management",
+      "CPU Scheduling",
+      "Synchronization",
+      "Deadlocks"
+    ]
+  },
+
+  {
+    "category": "UI/UX Design",
+    "skills": [
+      "Figma",
+      "Adobe XD",
+      "Wireframing",
+      "Prototyping",
+      "User Research",
+      "User Experience",
+      "User Interface Design",
+      "Design Systems",
+      "Accessibility"
+    ]
+  },
+
+  {
+    "category": "IoT",
+    "skills": [
+      "Arduino",
+      "ESP32",
+      "Raspberry Pi",
+      "MQTT",
+      "Sensors",
+      "Embedded C",
+      "IoT Protocols",
+      "Edge Computing"
+    ]
+  },
+
+  {
+    "category": "Blockchain",
+    "skills": [
+      "Blockchain Basics",
+      "Ethereum",
+      "Solidity",
+      "Smart Contracts",
+      "Web3",
+      "Hyperledger"
+    ]
+  },
+
+  {
+    "category": "AR/VR",
+    "skills": [
+      "Unity",
+      "Unreal Engine",
+      "ARCore",
+      "ARKit",
+      "Virtual Reality",
+      "Augmented Reality"
+    ]
+  },
+
+  {
+    "category": "Project Management",
+    "skills": [
+      "Agile",
+      "Scrum",
+      "Kanban",
+      "Sprint Planning",
+      "Risk Management",
+      "Requirement Analysis",
+      "Stakeholder Management"
+    ]
+  },
+
+  {
+    "category": "Professional Skills",
+    "skills": [
+      "Resume Writing",
+      "Interview Preparation",
+      "LinkedIn Optimization",
+      "Portfolio Building",
+      "Networking",
+      "Email Communication",
+      "Technical Writing",
+      "Presentation Skills"
+    ]
+  },
+  {
+    "category": "AI Frameworks & Libraries",
+    "skills": [
+      "LangGraph",
+      "CrewAI",
+      "AutoGen",
+      "Haystack",
+      "DSPy",
+      "Semantic Kernel",
+      "PydanticAI",
+      "Gradio",
+      "Streamlit",
+      "MLflow",
+      "Weights & Biases",
+      "DVC"
+    ]
+  },
+
+  {
+    "category": "Vector Databases",
+    "skills": [
+      "Pinecone",
+      "ChromaDB",
+      "FAISS",
+      "Weaviate",
+      "Milvus",
+      "Qdrant",
+      "Redis Vector Search",
+      "ElasticSearch",
+      "OpenSearch"
+    ]
+  },
+
+  {
+    "category": "API Development",
+    "skills": [
+      "REST API",
+      "GraphQL",
+      "gRPC",
+      "WebSockets",
+      "OpenAPI",
+      "Swagger",
+      "API Versioning",
+      "Rate Limiting",
+      "JWT Authentication",
+      "OAuth 2.0"
+    ]
+  },
+
+  {
+    "category": "Software Architecture",
+    "skills": [
+      "MVC",
+      "Microservices",
+      "Monolithic Architecture",
+      "Event Driven Architecture",
+      "Clean Architecture",
+      "Hexagonal Architecture",
+      "Domain Driven Design",
+      "Design Patterns",
+      "SOLID Principles"
+    ]
+  },
+
+  {
+    "category": "Databases (Advanced)",
+    "skills": [
+      "Database Design",
+      "Normalization",
+      "Indexing",
+      "Transactions",
+      "Stored Procedures",
+      "Views",
+      "Triggers",
+      "Sharding",
+      "Replication",
+      "Database Optimization"
+    ]
+  },
+
+  {
+    "category": "Testing",
+    "skills": [
+      "Unit Testing",
+      "Integration Testing",
+      "System Testing",
+      "Regression Testing",
+      "Acceptance Testing",
+      "Load Testing",
+      "Stress Testing",
+      "Smoke Testing",
+      "PyTest",
+      "Mockito"
+    ]
+  },
+
+  {
+    "category": "Deployment",
+    "skills": [
+      "Vercel",
+      "Netlify",
+      "Render",
+      "Railway",
+      "Heroku",
+      "DigitalOcean",
+      "NGINX",
+      "Gunicorn",
+      "Uvicorn",
+      "Reverse Proxy"
+    ]
+  },
+
+  {
+    "category": "Monitoring & Logging",
+    "skills": [
+      "Grafana",
+      "Prometheus",
+      "ELK Stack",
+      "Kibana",
+      "CloudWatch",
+      "Sentry",
+      "Jaeger",
+      "OpenTelemetry"
+    ]
+  },
+
+  {
+    "category": "Message Queues",
+    "skills": [
+      "RabbitMQ",
+      "Apache Kafka",
+      "Amazon SQS",
+      "Redis Pub/Sub"
+    ]
+  },
+
+  {
+    "category": "Finance & Analytics",
+    "skills": [
+      "Financial Modeling",
+      "Forecasting",
+      "KPI Analysis",
+      "Business Intelligence",
+      "Market Analysis",
+      "Risk Analysis"
+    ]
+  },
+
+  {
+    "category": "Productivity Tools",
+    "skills": [
+      "VS Code",
+      "Jupyter Notebook",
+      "Google Colab",
+      "PyCharm",
+      "IntelliJ IDEA",
+      "Notion",
+      "Trello",
+      "Slack",
+      "Microsoft Teams"
+    ]
+  },
+
+  {
+    "category": "Documentation",
+    "skills": [
+      "Markdown",
+      "Technical Documentation",
+      "API Documentation",
+      "README Writing",
+      "SRS Documentation",
+      "User Manuals"
+    ]
+  },
+
+  {
+    "category": "Research Skills",
+    "skills": [
+      "Literature Review",
+      "Reading Research Papers",
+      "Experiment Design",
+      "Model Evaluation",
+      "Benchmarking",
+      "A/B Testing"
+    ]
+  },
+
+  {
+    "category": "Emerging Technologies",
+    "skills": [
+      "Edge AI",
+      "TinyML",
+      "Federated Learning",
+      "Quantum Computing",
+      "Digital Twins",
+      "Explainable AI",
+      "Responsible AI",
+      "AI Ethics"
+    ]
+  }
+]

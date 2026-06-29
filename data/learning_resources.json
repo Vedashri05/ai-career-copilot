@@ -1,0 +1,470 @@
+[
+  {
+    "role": "Software Engineer",
+    "documentation": [
+      "https://docs.oracle.com/",
+      "https://docs.python.org/3/",
+      "https://git-scm.com/doc"
+    ],
+    "courses": [
+      "CS50 by Harvard",
+      "Programming Foundations by Coursera",
+      "Java Programming by Duke University"
+    ],
+    "youtube_channels": [
+      "freeCodeCamp",
+      "CodeWithHarry",
+      "Apna College",
+      "NeetCode"
+    ],
+    "books": [
+      "Clean Code",
+      "The Pragmatic Programmer",
+      "Cracking the Coding Interview"
+    ],
+    "practice_platforms": [
+      "LeetCode",
+      "HackerRank",
+      "Codeforces",
+      "GeeksforGeeks"
+    ]
+  },
+  {
+    "role": "Backend Developer",
+    "documentation": [
+      "https://fastapi.tiangolo.com/",
+      "https://flask.palletsprojects.com/",
+      "https://expressjs.com/"
+    ],
+    "courses": [
+      "FastAPI Complete Course",
+      "Backend Development by Meta",
+      "Node.js by Coursera"
+    ],
+    "youtube_channels": [
+      "freeCodeCamp",
+      "Tech With Tim",
+      "CodeWithHarry"
+    ],
+    "books": [
+      "Designing Data-Intensive Applications",
+      "Web API Design"
+    ],
+    "practice_platforms": [
+      "Frontend Mentor API Challenges",
+      "GitHub",
+      "Postman"
+    ]
+  },
+  {
+    "role": "Frontend Developer",
+    "documentation": [
+      "https://developer.mozilla.org/",
+      "https://react.dev/",
+      "https://nextjs.org/docs"
+    ],
+    "courses": [
+      "Meta Front-End Developer",
+      "Scrimba React Course",
+      "Frontend Masters"
+    ],
+    "youtube_channels": [
+      "Traversy Media",
+      "Codevolution",
+      "Kevin Powell",
+      "freeCodeCamp"
+    ],
+    "books": [
+      "Eloquent JavaScript",
+      "JavaScript: The Good Parts"
+    ],
+    "practice_platforms": [
+      "Frontend Mentor",
+      "CodePen",
+      "CSSBattle"
+    ]
+  },
+  {
+    "role": "Full Stack Developer",
+    "documentation": [
+      "https://react.dev/",
+      "https://nodejs.org/docs",
+      "https://www.mongodb.com/docs/"
+    ],
+    "courses": [
+      "Meta Full Stack Developer",
+      "The Odin Project",
+      "Full Stack Open"
+    ],
+    "youtube_channels": [
+      "freeCodeCamp",
+      "Programming with Mosh",
+      "CodeWithHarry"
+    ],
+    "books": [
+      "Full Stack React",
+      "Node.js Design Patterns"
+    ],
+    "practice_platforms": [
+      "Frontend Mentor",
+      "GitHub",
+      "LeetCode"
+    ]
+  },
+  {
+    "role": "Mobile App Developer",
+    "documentation": [
+      "https://developer.android.com/",
+      "https://docs.flutter.dev/",
+      "https://firebase.google.com/docs"
+    ],
+    "courses": [
+      "Android Basics by Google",
+      "Flutter Bootcamp",
+      "Meta Android Developer"
+    ],
+    "youtube_channels": [
+      "Philipp Lackner",
+      "Coding with Mitch",
+      "freeCodeCamp"
+    ],
+    "books": [
+      "Android Programming: The Big Nerd Ranch Guide",
+      "Flutter Apprentice"
+    ],
+    "practice_platforms": [
+      "GitHub",
+      "Firebase",
+      "Google Codelabs"
+    ]
+  },
+  {
+    "role": "Machine Learning Engineer",
+    "documentation": [
+      "https://scikit-learn.org/stable/",
+      "https://www.tensorflow.org/learn",
+      "https://pytorch.org/tutorials/",
+      "https://numpy.org/doc/",
+      "https://pandas.pydata.org/docs/"
+    ],
+    "courses": [
+      "Machine Learning Specialization - DeepLearning.AI",
+      "Machine Learning Crash Course - Google",
+      "Practical Deep Learning for Coders - fast.ai"
+    ],
+    "youtube_channels": [
+      "Krish Naik",
+      "StatQuest",
+      "Andrej Karpathy",
+      "freeCodeCamp",
+      "CampusX"
+    ],
+    "books": [
+      "Hands-On Machine Learning with Scikit-Learn, Keras & TensorFlow",
+      "Introduction to Statistical Learning",
+      "Pattern Recognition and Machine Learning"
+    ],
+    "practice_platforms": [
+      "Kaggle",
+      "Papers with Code",
+      "DrivenData",
+      "LeetCode SQL"
+    ]
+  },
+
+  {
+    "role": "AI Engineer",
+    "documentation": [
+      "https://huggingface.co/docs",
+      "https://python.langchain.com/",
+      "https://docs.llamaindex.ai/",
+      "https://platform.openai.com/docs",
+      "https://ai.google.dev/"
+    ],
+    "courses": [
+      "Generative AI with LLMs - DeepLearning.AI",
+      "Prompt Engineering for Developers",
+      "LangChain for LLM Application Development"
+    ],
+    "youtube_channels": [
+      "Krish Naik",
+      "AssemblyAI",
+      "Matt Wolfe",
+      "Nicholas Renotte",
+      "freeCodeCamp"
+    ],
+    "books": [
+      "Natural Language Processing with Transformers",
+      "Deep Learning",
+      "AI Engineering"
+    ],
+    "practice_platforms": [
+      "Hugging Face",
+      "Kaggle",
+      "GitHub",
+      "Papers with Code"
+    ]
+  },
+
+  {
+    "role": "Data Scientist",
+    "documentation": [
+      "https://pandas.pydata.org/docs/",
+      "https://numpy.org/doc/",
+      "https://matplotlib.org/stable/",
+      "https://seaborn.pydata.org/",
+      "https://scikit-learn.org/stable/"
+    ],
+    "courses": [
+      "IBM Data Science Professional Certificate",
+      "Google Advanced Data Analytics",
+      "Machine Learning Specialization - DeepLearning.AI"
+    ],
+    "youtube_channels": [
+      "Krish Naik",
+      "StatQuest",
+      "CampusX",
+      "freeCodeCamp"
+    ],
+    "books": [
+      "Python for Data Analysis",
+      "Hands-On Machine Learning",
+      "Storytelling with Data"
+    ],
+    "practice_platforms": [
+      "Kaggle",
+      "DrivenData",
+      "Analytics Vidhya",
+      "DataCamp"
+    ]
+  },
+
+  {
+    "role": "Data Analyst",
+    "documentation": [
+      "https://learn.microsoft.com/power-bi/",
+      "https://help.tableau.com/",
+      "https://pandas.pydata.org/docs/"
+    ],
+    "courses": [
+      "Google Data Analytics Professional Certificate",
+      "Microsoft Power BI Learning Path",
+      "IBM Data Analyst Professional Certificate"
+    ],
+    "youtube_channels": [
+      "Alex The Analyst",
+      "Luke Barousse",
+      "freeCodeCamp",
+      "Chandoo"
+    ],
+    "books": [
+      "Storytelling with Data",
+      "Python for Data Analysis",
+      "SQL Cookbook"
+    ],
+    "practice_platforms": [
+      "Kaggle",
+      "DataCamp",
+      "StrataScratch",
+      "LeetCode SQL"
+    ]
+  },
+
+  {
+    "role": "MLOps Engineer",
+    "documentation": [
+      "https://mlflow.org/docs/latest/",
+      "https://kubernetes.io/docs/",
+      "https://docs.docker.com/",
+      "https://aws.amazon.com/documentation/",
+      "https://www.terraform.io/docs"
+    ],
+    "courses": [
+      "Machine Learning Engineering for Production (MLOps) - DeepLearning.AI",
+      "Docker Mastery",
+      "Kubernetes for Developers"
+    ],
+    "youtube_channels": [
+      "TechWorld with Nana",
+      "Krish Naik",
+      "Google Cloud Tech",
+      "freeCodeCamp"
+    ],
+    "books": [
+      "Machine Learning Engineering",
+      "Building Machine Learning Powered Applications",
+      "Designing Machine Learning Systems"
+    ],
+    "practice_platforms": [
+      "GitHub",
+      "AWS Skill Builder",
+      "Google Cloud Skills Boost",
+      "Docker Labs"
+    ]
+  },
+  {
+    "role": "Cloud Engineer",
+    "documentation": [
+      "https://docs.aws.amazon.com/",
+      "https://learn.microsoft.com/azure/",
+      "https://cloud.google.com/docs",
+      "https://kubernetes.io/docs/",
+      "https://docs.docker.com/"
+    ],
+    "courses": [
+      "AWS Cloud Practitioner Essentials",
+      "Google Cloud Fundamentals",
+      "Microsoft Azure Fundamentals (AZ-900)"
+    ],
+    "youtube_channels": [
+      "TechWorld with Nana",
+      "AWS",
+      "Google Cloud Tech",
+      "Microsoft Azure",
+      "freeCodeCamp"
+    ],
+    "books": [
+      "AWS Certified Cloud Practitioner Study Guide",
+      "Cloud Computing Concepts",
+      "Kubernetes Up & Running"
+    ],
+    "practice_platforms": [
+      "AWS Skill Builder",
+      "Google Cloud Skills Boost",
+      "Microsoft Learn",
+      "KodeKloud"
+    ]
+  },
+
+  {
+    "role": "DevOps Engineer",
+    "documentation": [
+      "https://docs.docker.com/",
+      "https://kubernetes.io/docs/",
+      "https://www.jenkins.io/doc/",
+      "https://developer.hashicorp.com/terraform/docs",
+      "https://docs.ansible.com/"
+    ],
+    "courses": [
+      "Docker & Kubernetes: The Complete Guide",
+      "DevOps on AWS",
+      "Jenkins for Beginners"
+    ],
+    "youtube_channels": [
+      "TechWorld with Nana",
+      "KodeKloud",
+      "freeCodeCamp",
+      "DevOps Directive"
+    ],
+    "books": [
+      "The DevOps Handbook",
+      "Continuous Delivery",
+      "Accelerate"
+    ],
+    "practice_platforms": [
+      "KodeKloud",
+      "Play with Docker",
+      "Katacoda",
+      "GitHub"
+    ]
+  },
+
+  {
+    "role": "Cybersecurity Analyst",
+    "documentation": [
+      "https://owasp.org/",
+      "https://nmap.org/book/",
+      "https://www.wireshark.org/docs/",
+      "https://attack.mitre.org/",
+      "https://www.cisa.gov/"
+    ],
+    "courses": [
+      "Google Cybersecurity Professional Certificate",
+      "CompTIA Security+ Training",
+      "Cisco Networking Academy Cybersecurity"
+    ],
+    "youtube_channels": [
+      "John Hammond",
+      "NetworkChuck",
+      "David Bombal",
+      "HackerSploit",
+      "freeCodeCamp"
+    ],
+    "books": [
+      "The Web Application Hacker's Handbook",
+      "Hacking: The Art of Exploitation",
+      "Computer Networking: A Top-Down Approach"
+    ],
+    "practice_platforms": [
+      "TryHackMe",
+      "Hack The Box",
+      "OverTheWire",
+      "PortSwigger Web Security Academy"
+    ]
+  },
+
+  {
+    "role": "QA Automation Engineer",
+    "documentation": [
+      "https://www.selenium.dev/documentation/",
+      "https://playwright.dev/docs/",
+      "https://postman.com/",
+      "https://junit.org/",
+      "https://testng.org/"
+    ],
+    "courses": [
+      "Selenium WebDriver with Java",
+      "Playwright Automation Testing",
+      "API Testing with Postman"
+    ],
+    "youtube_channels": [
+      "Automation Step by Step",
+      "LambdaTest",
+      "Execute Automation",
+      "freeCodeCamp"
+    ],
+    "books": [
+      "Selenium Design Patterns",
+      "Foundations of Software Testing",
+      "Agile Testing"
+    ],
+    "practice_platforms": [
+      "Guru99",
+      "Test Automation University",
+      "GitHub",
+      "Postman Academy"
+    ]
+  },
+
+  {
+    "role": "Business Analyst",
+    "documentation": [
+      "https://learn.microsoft.com/power-bi/",
+      "https://help.tableau.com/",
+      "https://www.atlassian.com/software/jira/guides",
+      "https://www.iiba.org/"
+    ],
+    "courses": [
+      "Google Business Intelligence Certificate",
+      "Microsoft Power BI Learning Path",
+      "Business Analysis Fundamentals"
+    ],
+    "youtube_channels": [
+      "Alex The Analyst",
+      "Chandoo",
+      "Guy in a Cube",
+      "freeCodeCamp"
+    ],
+    "books": [
+      "Business Analysis Body of Knowledge (BABOK)",
+      "Business Analysis for Practitioners",
+      "The Pyramid Principle"
+    ],
+    "practice_platforms": [
+      "Microsoft Learn",
+      "DataCamp",
+      "Coursera",
+      "LinkedIn Learning"
+    ]
+  }
+]

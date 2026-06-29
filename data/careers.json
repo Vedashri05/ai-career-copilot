@@ -1,0 +1,407 @@
+[
+  {
+    "id": "SE001",
+    "role": "Software Engineer",
+    "category": "Software Development",
+    "description": "Design, develop, test, and maintain software applications for desktop, web, and enterprise systems.",
+    "required_skills": [
+      "Programming",
+      "Data Structures and Algorithms",
+      "OOP",
+      "DBMS",
+      "Operating Systems",
+      "Computer Networks",
+      "Git"
+    ],
+    "preferred_skills": [
+      "Java",
+      "Python",
+      "C++",
+      "SQL",
+      "Docker",
+      "AWS"
+    ],
+    "soft_skills": [
+      "Problem Solving",
+      "Communication",
+      "Teamwork",
+      "Time Management"
+    ]
+  },
+  {
+    "id": "BE001",
+    "role": "Backend Developer",
+    "category": "Software Development",
+    "description": "Develop scalable server-side applications, APIs, and databases.",
+    "required_skills": [
+      "Python",
+      "FastAPI",
+      "REST API",
+      "SQL",
+      "Git"
+    ],
+    "preferred_skills": [
+      "Docker",
+      "AWS",
+      "Redis",
+      "MongoDB",
+      "Linux"
+    ],
+    "soft_skills": [
+      "Logical Thinking",
+      "Debugging",
+      "Communication",
+      "Collaboration"
+    ]
+  },
+  {
+    "id": "FE001",
+    "role": "Frontend Developer",
+    "category": "Software Development",
+    "description": "Build responsive and interactive user interfaces for web applications.",
+    "required_skills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React",
+      "Git"
+    ],
+    "preferred_skills": [
+      "TypeScript",
+      "Next.js",
+      "Tailwind CSS",
+      "Redux"
+    ],
+    "soft_skills": [
+      "Creativity",
+      "Communication",
+      "Attention to Detail",
+      "Teamwork"
+    ]
+  },
+  {
+    "id": "FS001",
+    "role": "Full Stack Developer",
+    "category": "Software Development",
+    "description": "Develop complete web applications including frontend, backend, and databases.",
+    "required_skills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "Git"
+    ],
+    "preferred_skills": [
+      "Docker",
+      "AWS",
+      "TypeScript",
+      "CI/CD"
+    ],
+    "soft_skills": [
+      "Problem Solving",
+      "Communication",
+      "Leadership",
+      "Time Management"
+    ]
+  },
+  {
+    "id": "MA001",
+    "role": "Mobile App Developer",
+    "category": "Software Development",
+    "description": "Develop Android and iOS mobile applications with modern frameworks.",
+    "required_skills": [
+      "Java",
+      "Kotlin",
+      "Flutter",
+      "Android Studio",
+      "Git"
+    ],
+    "preferred_skills": [
+      "Firebase",
+      "REST APIs",
+      "SQLite",
+      "UI Design"
+    ],
+    "soft_skills": [
+      "Creativity",
+      "Communication",
+      "Analytical Thinking",
+      "Problem Solving"
+    ]
+  },
+  {
+    "id": "MLE001",
+    "role": "Machine Learning Engineer",
+    "category": "Artificial Intelligence",
+    "description": "Design, train, optimize, and deploy machine learning models for real-world applications.",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "Machine Learning",
+      "Statistics",
+      "Scikit-learn",
+      "Git"
+    ],
+    "preferred_skills": [
+      "TensorFlow",
+      "PyTorch",
+      "Docker",
+      "AWS",
+      "FastAPI",
+      "Linux",
+      "MLOps"
+    ],
+    "soft_skills": [
+      "Problem Solving",
+      "Critical Thinking",
+      "Analytical Thinking",
+      "Communication"
+    ]
+  },
+  {
+    "id": "AI001",
+    "role": "AI Engineer",
+    "category": "Artificial Intelligence",
+    "description": "Develop intelligent AI applications using LLMs, deep learning, NLP, computer vision, and generative AI technologies.",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "Deep Learning",
+      "NLP",
+      "Git"
+    ],
+    "preferred_skills": [
+      "LLMs",
+      "RAG",
+      "LangChain",
+      "Vector Databases",
+      "Prompt Engineering",
+      "FastAPI",
+      "Docker"
+    ],
+    "soft_skills": [
+      "Creativity",
+      "Problem Solving",
+      "Research Mindset",
+      "Communication"
+    ]
+  },
+  {
+    "id": "DS001",
+    "role": "Data Scientist",
+    "category": "Data Science & Analytics",
+    "description": "Extract meaningful insights from data and build predictive machine learning models.",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "Statistics",
+      "Pandas",
+      "NumPy",
+      "Machine Learning"
+    ],
+    "preferred_skills": [
+      "Power BI",
+      "Tableau",
+      "Deep Learning",
+      "AWS",
+      "Git",
+      "TensorFlow"
+    ],
+    "soft_skills": [
+      "Analytical Thinking",
+      "Communication",
+      "Critical Thinking",
+      "Problem Solving"
+    ]
+  },
+  {
+    "id": "DA001",
+    "role": "Data Analyst",
+    "category": "Data Science & Analytics",
+    "description": "Analyze datasets, prepare reports, build dashboards, and help organizations make data-driven decisions.",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Python",
+      "Pandas",
+      "Data Visualization"
+    ],
+    "preferred_skills": [
+      "Power BI",
+      "Tableau",
+      "Statistics",
+      "Business Analytics"
+    ],
+    "soft_skills": [
+      "Communication",
+      "Presentation Skills",
+      "Attention to Detail",
+      "Analytical Thinking"
+    ]
+  },
+  {
+    "id": "MLO001",
+    "role": "MLOps Engineer",
+    "category": "Artificial Intelligence",
+    "description": "Deploy, monitor, automate, and maintain machine learning models in production environments.",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "Docker",
+      "Git",
+      "Linux"
+    ],
+    "preferred_skills": [
+      "Kubernetes",
+      "AWS",
+      "Azure",
+      "CI/CD",
+      "MLflow",
+      "Kubeflow",
+      "Terraform"
+    ],
+    "soft_skills": [
+      "Problem Solving",
+      "Automation Mindset",
+      "Communication",
+      "Teamwork"
+    ]
+  },
+  {
+    "id": "CE001",
+    "role": "Cloud Engineer",
+    "category": "Cloud Computing",
+    "description": "Design, deploy, and manage cloud infrastructure and cloud-native applications.",
+    "required_skills": [
+      "Linux",
+      "Networking",
+      "AWS",
+      "Cloud Computing",
+      "Git"
+    ],
+    "preferred_skills": [
+      "Azure",
+      "Google Cloud",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "Python"
+    ],
+    "soft_skills": [
+      "Problem Solving",
+      "Communication",
+      "Analytical Thinking",
+      "Adaptability"
+    ]
+  },
+  {
+    "id": "DE001",
+    "role": "DevOps Engineer",
+    "category": "Cloud Computing",
+    "description": "Automate software development, testing, deployment, and infrastructure management.",
+    "required_skills": [
+      "Linux",
+      "Git",
+      "Docker",
+      "CI/CD",
+      "Shell Scripting"
+    ],
+    "preferred_skills": [
+      "Kubernetes",
+      "AWS",
+      "Jenkins",
+      "Terraform",
+      "Python",
+      "Ansible"
+    ],
+    "soft_skills": [
+      "Automation Mindset",
+      "Problem Solving",
+      "Teamwork",
+      "Communication"
+    ]
+  },
+  {
+    "id": "CSA001",
+    "role": "Cybersecurity Analyst",
+    "category": "Cyber Security",
+    "description": "Protect systems, applications, and networks from cyber threats by identifying vulnerabilities and implementing security measures.",
+    "required_skills": [
+      "Networking",
+      "Linux",
+      "Cyber Security",
+      "Python",
+      "Operating Systems"
+    ],
+    "preferred_skills": [
+      "Wireshark",
+      "Nmap",
+      "Burp Suite",
+      "OWASP",
+      "Cryptography",
+      "Firewalls"
+    ],
+    "soft_skills": [
+      "Attention to Detail",
+      "Critical Thinking",
+      "Problem Solving",
+      "Analytical Thinking"
+    ]
+  },
+  {
+    "id": "QA001",
+    "role": "QA Automation Engineer",
+    "category": "Quality Assurance",
+    "description": "Design automated test cases and ensure software quality using testing frameworks.",
+    "required_skills": [
+      "Java",
+      "Python",
+      "Selenium",
+      "Testing",
+      "Git"
+    ],
+    "preferred_skills": [
+      "JUnit",
+      "TestNG",
+      "Cypress",
+      "Postman",
+      "REST API Testing",
+      "Jenkins"
+    ],
+    "soft_skills": [
+      "Attention to Detail",
+      "Communication",
+      "Analytical Thinking",
+      "Patience"
+    ]
+  },
+  {
+    "id": "BA001",
+    "role": "Business Analyst",
+    "category": "Business & Analytics",
+    "description": "Bridge business requirements and technical solutions by analyzing processes, gathering requirements, and supporting decision-making.",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Business Analysis",
+      "Communication",
+      "Documentation"
+    ],
+    "preferred_skills": [
+      "Power BI",
+      "Tableau",
+      "Agile",
+      "JIRA",
+      "Visio"
+    ],
+    "soft_skills": [
+      "Communication",
+      "Presentation Skills",
+      "Leadership",
+      "Critical Thinking"
+    ]
+  }
+]

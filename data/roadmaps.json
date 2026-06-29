@@ -1,0 +1,369 @@
+[
+    {
+        "role": "Software Engineer",
+        "duration": "8-12 Months",
+        "beginner": [
+            "Learn Programming (Java/Python/C++)",
+            "Learn Data Structures",
+            "Practice Basic Algorithms",
+            "Learn Git & GitHub"
+        ],
+        "intermediate": [
+            "Learn OOP",
+            "Learn DBMS",
+            "Learn Operating Systems",
+            "Learn Computer Networks",
+            "Build 2-3 Projects"
+        ],
+        "advanced": [
+            "Practice DSA on LeetCode",
+            "Learn System Design Basics",
+            "Mock Interviews",
+            "Open Source Contributions"
+        ]
+    },
+
+    {
+        "role": "Backend Developer",
+        "duration": "6-10 Months",
+        "beginner": [
+        "Master Python",
+        "Learn SQL",
+        "Understand HTTP",
+        "Learn REST APIs"
+        ],
+        "intermediate": [
+        "Learn FastAPI",
+        "Authentication using JWT",
+        "Database Design",
+        "Build CRUD APIs"
+        ],
+        "advanced": [
+        "Docker",
+        "AWS",
+        "Caching (Redis)",
+        "API Deployment"
+        ]
+    },
+
+    {
+        "role": "Frontend Developer",
+        "duration": "5-8 Months",
+        "beginner": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+        ],
+        "intermediate": [
+        "React",
+        "State Management",
+        "Tailwind CSS",
+        "Responsive Design"
+        ],
+        "advanced": [
+        "Next.js",
+        "Performance Optimization",
+        "Testing",
+        "Deployment"
+        ]
+    },
+
+    {
+        "role": "Full Stack Developer",
+        "duration": "8-12 Months",
+        "beginner": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React"
+        ],
+        "intermediate": [
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "Authentication"
+        ],
+        "advanced": [
+        "Docker",
+        "Cloud Deployment",
+        "CI/CD",
+        "System Design"
+        ]
+    },
+
+    {
+        "role": "Mobile App Developer",
+        "duration": "6-10 Months",
+        "beginner": [
+        "Java/Kotlin",
+        "Android Studio",
+        "UI Basics"
+        ],
+        "intermediate": [
+        "Firebase",
+        "SQLite",
+        "REST APIs",
+        "Flutter Basics"
+        ],
+        "advanced": [
+        "State Management",
+        "App Deployment",
+        "Performance Optimization"
+        ]
+    },
+    {
+        "role": "Machine Learning Engineer",
+        "duration": "8-12 Months",
+        "beginner": [
+        "Master Python",
+        "Learn SQL",
+        "Study Statistics & Probability",
+        "Learn Linear Algebra",
+        "Learn Pandas & NumPy"
+        ],
+        "intermediate": [
+        "Learn Machine Learning Algorithms",
+        "Feature Engineering",
+        "Model Evaluation",
+        "Scikit-learn",
+        "Build ML Projects"
+        ],
+        "advanced": [
+        "Deep Learning",
+        "TensorFlow or PyTorch",
+        "Docker",
+        "AWS",
+        "MLOps Basics",
+        "Deploy ML Models using FastAPI"
+        ]
+    },
+
+    {
+        "role": "AI Engineer",
+        "duration": "10-14 Months",
+        "beginner": [
+        "Python",
+        "SQL",
+        "Statistics",
+        "Machine Learning Basics",
+        "Git"
+        ],
+        "intermediate": [
+        "Deep Learning",
+        "Natural Language Processing",
+        "Computer Vision",
+        "Transformers",
+        "Build AI Projects"
+        ],
+        "advanced": [
+        "Large Language Models (LLMs)",
+        "Prompt Engineering",
+        "RAG (Retrieval-Augmented Generation)",
+        "LangChain/LlamaIndex",
+        "Vector Databases",
+        "Deploy AI Applications"
+        ]
+    },
+
+    {
+        "role": "Data Scientist",
+        "duration": "8-12 Months",
+        "beginner": [
+        "Python",
+        "SQL",
+        "Statistics",
+        "Excel",
+        "Pandas & NumPy"
+        ],
+        "intermediate": [
+        "Exploratory Data Analysis",
+        "Data Visualization",
+        "Machine Learning",
+        "Feature Engineering",
+        "Model Evaluation"
+        ],
+        "advanced": [
+        "Deep Learning",
+        "Time Series Analysis",
+        "Recommendation Systems",
+        "Cloud Platforms",
+        "End-to-End ML Projects"
+        ]
+    },
+
+    {
+    "role": "Data Analyst",
+    "duration": "4-6 Months",
+    "beginner": [
+    "Excel",
+    "SQL",
+    "Basic Statistics",
+    "Python Basics"
+    ],
+    "intermediate": [
+    "Pandas",
+    "Data Cleaning",
+    "Power BI",
+    "Tableau",
+    "Dashboard Building"
+    ],
+    "advanced": [
+    "Business Analytics",
+    "Advanced SQL",
+    "Storytelling with Data",
+    "Business Case Studies"
+    ]
+    },
+
+    {
+    "role": "MLOps Engineer",
+    "duration": "10-14 Months",
+    "beginner": [
+    "Python",
+    "Linux",
+    "Git",
+    "Docker"
+    ],
+    "intermediate": [
+    "Machine Learning Pipelines",
+    "CI/CD",
+    "MLflow",
+    "FastAPI",
+    "Cloud Basics"
+    ],
+    "advanced": [
+    "Kubernetes",
+    "Kubeflow",
+    "AWS SageMaker",
+    "Terraform",
+    "Production ML Monitoring"
+    ]
+    },
+    {
+    "role": "Cloud Engineer",
+    "duration": "6-10 Months",
+    "beginner": [
+      "Learn Linux Fundamentals",
+      "Understand Computer Networking",
+      "Learn Python Basics",
+      "Understand Cloud Computing Concepts",
+      "Learn Git & GitHub"
+    ],
+    "intermediate": [
+      "Learn AWS Core Services",
+      "Learn Microsoft Azure or Google Cloud",
+      "Understand IAM",
+      "Learn Virtual Machines",
+      "Work with Storage Services"
+    ],
+    "advanced": [
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "Cloud Security",
+      "Cloud Monitoring",
+      "Deploy Real-World Cloud Projects"
+    ]
+  },
+  {
+    "role": "DevOps Engineer",
+    "duration": "8-12 Months",
+    "beginner": [
+      "Linux",
+      "Shell Scripting",
+      "Git",
+      "Networking Basics",
+      "Python Basics"
+    ],
+    "intermediate": [
+      "Docker",
+      "Jenkins",
+      "CI/CD Pipelines",
+      "Infrastructure as Code",
+      "AWS Basics"
+    ],
+    "advanced": [
+      "Kubernetes",
+      "Terraform",
+      "Ansible",
+      "Monitoring with Prometheus & Grafana",
+      "Production Deployment"
+    ]
+  },
+  {
+    "role": "Cybersecurity Analyst",
+    "duration": "8-12 Months",
+    "beginner": [
+      "Computer Networks",
+      "Linux",
+      "Operating Systems",
+      "Python Basics",
+      "Cyber Security Fundamentals"
+    ],
+    "intermediate": [
+      "Ethical Hacking",
+      "Cryptography",
+      "OWASP Top 10",
+      "Wireshark",
+      "Nmap",
+      "Burp Suite"
+    ],
+    "advanced": [
+      "Penetration Testing",
+      "Cloud Security",
+      "Digital Forensics",
+      "Incident Response",
+      "Security Auditing"
+    ]
+  },
+  {
+    "role": "QA Automation Engineer",
+    "duration": "5-8 Months",
+    "beginner": [
+      "Software Testing Fundamentals",
+      "Java or Python",
+      "Git",
+      "Manual Testing",
+      "Test Case Design"
+    ],
+    "intermediate": [
+      "Selenium",
+      "JUnit/TestNG",
+      "API Testing with Postman",
+      "Database Testing",
+      "Bug Tracking Tools"
+    ],
+    "advanced": [
+      "Cypress",
+      "Performance Testing",
+      "CI/CD Integration",
+      "Automation Framework Design",
+      "Cloud Testing"
+    ]
+  },
+  {
+    "role": "Business Analyst",
+    "duration": "4-6 Months",
+    "beginner": [
+      "Business Analysis Basics",
+      "Excel",
+      "SQL",
+      "Communication Skills",
+      "Requirement Gathering"
+    ],
+    "intermediate": [
+      "Power BI",
+      "Tableau",
+      "Data Visualization",
+      "Agile Methodology",
+      "JIRA"
+    ],
+    "advanced": [
+      "Business Process Modeling",
+      "Stakeholder Management",
+      "Advanced Analytics",
+      "Product Strategy",
+      "Project Management"
+    ]
+  }
+]
